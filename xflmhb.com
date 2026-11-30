@@ -46,13 +46,6 @@ zLxxzx.xyz
 zhongyuwangLuo.xyz
 #jkmh
 shiakiw.com
-#cyys 茶顏悅色 
-fajbnxh.com
-bjgdds.com
-cfsdeyypt.com
-bovehub.com
-guzeyou.com
-hzzyjkys.com
 #ldy
 doufan888.com
 yuxiu1980.com
